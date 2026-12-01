@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saaj Resort | Beachfront Stays, Villa & Team Offsites</title>
+<meta name="description" content="Saaj Resort: a beachfront coconut-grove resort with standard, premium and beach rooms, a 3BHK villa, pool lawn, home-style Konkan thalis and corporate offsites.">
+<meta property="og:title" content="Saaj Resort | Where the grove meets the sea">
+<meta property="og:description" content="Beach rooms, a 3BHK villa, pool lawn, hammocks and fresh fish thalis. Plan a getaway or a team offsite.">
+<meta property="og:image" content="img/beach-tall.webp">
+<meta name="theme-color" content="#0c2f36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230c2f36'/%3E%3Ccircle cx='32' cy='30' r='11' fill='%23f2b33d'/%3E%3Cpath d='M8 42q6-4 12 0t12 0 12 0 12 0' stroke='%23efe4d2' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="sea" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<div id="loader" aria-hidden="true">
+  <div class="ld-sun"></div>
+  <div class="ld-word">Saaj</div>
+</div>
+
+<header class="nav" id="top">
+  <a class="brand" href="#hero" aria-label="Saaj Resort home"><span class="b1">Saaj</span><span class="b2">Resort</span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#stays">Stays</a>
+    <a href="#tour">360° Tour</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#kitchen">Kitchen</a>
+    <a href="#corporate">Corporate</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-sm btn-sun" href="#enquire" data-open="getaway">Book now</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="dial" aria-hidden="true"><span class="dial-ico"></span><span class="dial-t">6:30 am</span></div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-in">
+    <p class="kicker" data-hero>Beachfront resort · Konkan coast</p>
+    <h1 class="hero-title" data-hero>
+      <span class="ht-a">Saaj</span>
+      <span class="ht-b">where the coconut grove meets the sea</span>
+    </h1>
+    <p class="hero-sub" data-hero>Laterite cottages, a 3BHK villa, hammocks between the palms and a gate that opens straight onto the beach.</p>
+    <div class="split" data-hero>
+      <a class="path" href="#enquire" data-open="getaway">
+        <span class="path-k">Families · couples · friends</span>
+        <span class="path-t">Plan a getaway</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="path path-dark" href="#corporate">
+        <span class="path-k">Teams · offsites · day outings</span>
+        <span class="path-t">Plan a team offsite</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span>Scroll through a day at Saaj</div>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="about">
+  <div class="intro-card" data-reveal>
+    <p class="eyebrow">Morning at Saaj</p>
+    <h2>Slow mornings, sandy feet and the sound of the waves.</h2>
+    <p>Saaj Resort sits in a shaded coconut grove right beside the beach. Step out of your room onto red laterite verandahs, take the garden path to the sea gate, and spend the afternoon between the pool lawn and a hammock. At night, the kitchen serves fresh surmai and pomfret thalis.</p>
+    <ul class="facts">
+      <li><b>4</b><span>ways to stay</span></li>
+      <li><b>Beach</b><span>at the garden gate</span></li>
+      <li><b>Pool</b><span>lawn &amp; games</span></li>
+      <li><b>Fresh</b><span>home-style thalis</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- STAYS -->
+<section class="stays" id="stays">
+  <div class="stays-head">
+    <p class="eyebrow">Stays</p>
+    <h2>Pick your corner of the grove</h2>
+    <p class="muted">Prices are per person. Extra bed ₹500.</p>
+  </div>
+  <div class="stays-pin">
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<!-- INTERLUDE 1 -->
+<section class="interlude" aria-label="Noon at Saaj">
+  <p class="big-line" data-reveal>High noon.<br><em>The grove keeps it cool.</em></p>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="exp" id="experiences">
+  <div class="wrap">
+    <p class="eyebrow">Experiences</p>
+    <h2>Everything worth doing, a few steps apart</h2>
+    <div class="amen" data-reveal>
+      <span>Wi-Fi</span><span>Parking</span><span>Hot &amp; cold water</span><span>Pool lawn</span><span>Indoor games</span><span>Outdoor games</span><span>Karaoke</span><span>Restaurant</span>
+    </div>
+    <div class="mosaic">
+      <figure class="m m1" data-reveal><img src="img/beach-tall.webp" alt="The beach in front of Saaj Resort" loading="lazy"><figcaption><b>The beach</b>Walk through the garden gate and you're on the sand.</figcaption></figure>
+      <figure class="m m2" data-reveal><img src="img/hammocks.webp" alt="Hammocks strung between coconut palms" loading="lazy"><figcaption><b>Hammock grove</b>Afternoon naps in the shade of the palms.</figcaption></figure>
+      <figure class="m m3" data-reveal><img src="img/swings.webp" alt="Wooden swings in the garden" loading="lazy"><figcaption><b>Outdoor games</b>Swings, lawn games and space to run around.</figcaption></figure>
+      <figure class="m m4" data-reveal><img src="img/grove.webp" alt="Shaded path with seating in the coconut grove" loading="lazy"><figcaption><b>Pool lawn &amp; grove</b>Sit-outs under the palms for chai and long chats.</figcaption></figure>
+      <figure class="m m5" data-reveal><img src="img/sitout2.webp" alt="Covered dining sit-out surrounded by greenery" loading="lazy"><figcaption><b>Karaoke nights</b>Sing it out under the tiled sit-out after dinner.</figcaption></figure>
+      <figure class="m m6" data-reveal><img src="img/beach-gate.webp" alt="Garden path leading to the beach gate" loading="lazy"><figcaption><b>The sea gate</b>A green walk from your room to the waves.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 360 TOUR -->
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div class="tour-head">
+      <div>
+        <p class="eyebrow">360° virtual tour</p>
+        <h2>Walk through Saaj before you arrive</h2>
+      </div>
+      <p class="muted">Tap any spot to open it in 360° on Google Maps.</p>
+    </div>
+    <h3 class="tour-sub">The resort</h3>
+    <div class="tiles" id="tiles-resort"></div>
+    <h3 class="tour-sub">The 3BHK villa</h3>
+    <div class="tiles" id="tiles-villa"></div>
+  </div>
+</section>
+
+<!-- KITCHEN -->
+<section class="kitchen" id="kitchen">
+  <div class="wrap kitchen-in">
+    <div class="k-copy" data-reveal>
+      <p class="eyebrow">Saaj kitchen</p>
+      <h2>Coastal thalis, cooked the home way</h2>
+      <p>Fresh surmai and pomfret, chicken and wholesome veg thalis, served in our restaurant and dining area.</p>
+    </div>
+    <div class="menu" id="menu"></div>
+  </div>
+</section>
+
+<!-- CORPORATE -->
+<section class="corp" id="corporate">
+  <div class="wrap">
+    <div class="corp-grid">
+      <div class="corp-copy" data-reveal>
+        <p class="eyebrow">For teams &amp; companies</p>
+        <h2>Offsites that actually feel like time off</h2>
+        <p>Bring your team to the coast. Book the 3BHK villa together with a block of rooms, hold sessions in the shaded sit-outs, and finish the day with games on the pool lawn and a karaoke night.</p>
+        <a class="btn btn-sun" href="#enquire" data-open="corporate">Get a group quote</a>
+      </div>
+      <div class="corp-cards">
+        <article class="cc" data-reveal><span class="cc-n">Offsites</span><h3>Team offsite stays</h3><p>Villa plus rooms, all meals planned, Wi-Fi and parking for the whole group.</p></article>
+        <article class="cc" data-reveal><span class="cc-n">Day outings</span><h3>Beach day outings</h3><p>Arrive in the morning, spend the day on the pool lawn and beach, with a thali lunch before you head back.</p></article>
+        <article class="cc" data-reveal><span class="cc-n">Celebrations</span><h3>Team celebrations</h3><p>Milestones, rewards trips and farewells, with karaoke, games and a group dinner.</p></article>
+        <article class="cc" data-reveal><span class="cc-n">Custom</span><h3>Custom group quotes</h3><p>Tell us your headcount, dates and budget, and we'll send a per-head package.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERLUDE 2 -->
+<section class="interlude" aria-label="Sunset at Saaj">
+  <p class="big-line" data-reveal>Sunset.<br><em>Find a spot on the sand.</em></p>
+</section>
+
+<!-- ENQUIRE -->
+<section class="enquire" id="enquire">
+  <div class="wrap enq-grid">
+    <div class="enq-copy" data-reveal>
+      <p class="eyebrow">Book your stay</p>
+      <h2>Tell us when you're coming</h2>
+      <p>Fill this in and it opens WhatsApp with your message ready to send. We'll reply with availability and a quote.</p>
+      <div class="contact">
+        <a class="ct" id="ct-wa" href="#"><span class="ct-k">WhatsApp</span><span class="ct-v" data-cfg="whatsappDisplay"></span></a>
+        <a class="ct" id="ct-call" href="#"><span class="ct-k">Call</span><span class="ct-v" data-cfg="phoneDisplay"></span></a>
+        <a class="ct" id="ct-mail" href="#"><span class="ct-k">Email</span><span class="ct-v" data-cfg="email"></span></a>
+      </div>
+    </div>
+    <form class="form" id="form" novalidate data-reveal>
+      <div class="seg" role="tablist" aria-label="Enquiry type">
+        <button type="button" role="tab" id="tab-getaway" aria-selected="true" data-mode="getaway">Getaway</button>
+        <button type="button" role="tab" id="tab-corporate" aria-selected="false" data-mode="corporate">Corporate</button>
+      </div>
+      <label class="f"><span>Your name</span><input id="f-name" name="name" autocomplete="name" required></label>
+      <label class="f corp-only"><span>Company</span><input id="f-company" name="company" autocomplete="organization"></label>
+      <div class="row2">
+        <label class="f"><span>Check-in</span><input id="f-in" type="date" name="in"></label>
+        <label class="f"><span>Check-out</span><input id="f-out" type="date" name="out"></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span>Guests</span><input id="f-guests" type="number" min="1" value="2" name="guests" inputmode="numeric"></label>
+        <label class="f retail-only"><span>Stay</span>
+          <select id="f-room" name="room">
+            <option>Standard room</option><option>Premium room</option><option>Beach room</option><option>3BHK villa</option><option>Not sure yet</option>
+          </select>
+        </label>
+        <label class="f corp-only"><span>Type</span>
+          <select id="f-type" name="type">
+            <option>Team offsite (overnight)</option><option>Day outing</option><option>Celebration</option><option>Other</option>
+          </select>
+        </label>
+      </div>
+      <label class="f"><span>Meals</span>
+        <select id="f-meal" name="meal"><option>Fish thali</option><option>Chicken thali</option><option>Veg thali</option><option>Mix / decide later</option></select>
+      </label>
+      <label class="f"><span>Anything else?</span><textarea id="f-note" rows="3" name="note" placeholder="Occasion, extra bed, arrival time…"></textarea></label>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn btn-sun btn-wide" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="map" data-reveal>
+      <iframe title="Saaj Resort on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=17.7766746,73.1169584&amp;z=15&amp;output=embed"></iframe>
+    </div>
+    <div class="visit-copy" data-reveal>
+      <p class="eyebrow">Find us</p>
+      <h2>Saaj Resort</h2>
+      <p>Just off the beach, inside a coconut grove. Free parking on site.</p>
+      <a class="btn btn-sun" href="https://maps.app.goo.gl/hGEzeKsEB2iuRpHE8" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand brand-foot"><span class="b1">Saaj</span><span class="b2">Resort</span></div>
+    <p>Beachfront stays · 3BHK villa · Team offsites</p>
+    <p class="small">© <span id="yr"></span> Saaj Resort</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script src="js/three.min.js" defer></script>
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="js/scene.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
